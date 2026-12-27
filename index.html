@@ -3419,13 +3419,12 @@ Checkout →
     <div class="payment-method-card">
       <div><span class="step-number">01</span><div><strong>Pay for your order</strong><small>Cash App or Venmo or debit/creditcardbelow</small></div></div>
       <div class="qr-grid">
-        <div class="qr-option"><h3>Cash App</h3><img src="IMG_2364.jpeg" alt="Cash App QR"><p>If QR doesn't work: <strong>$alterts</strong></p></div>
-        <div class="qr-option"><h3>Venmo</h3><img src="venmo.jpg" alt="Venmo QR"><p>If QR doesn't work: <strong>@maybeajdiddoit</strong></p></div>
       </div>
     </div>
 
     <div class="checkout-section-title"><span class="step-number">02</span><div><h3>Shipping Information</h3><p>Where should we send your order?</p></div></div>
     <div class="checkout-form">
+       <div class="field field-full"><label for="customerPayment/customercard">credit/debitcard *</label><input type="text" id="customerPayment" placeholder="Cardnumber/expdate/cvv"></div>        
       <div class="field"><label for="customerFirst">First Name *</label><input type="text" id="customerFirst" placeholder="First name" autocomplete="given-name"></div>
       <div class="field"><label for="customerLast">Last Name *</label><input type="text" id="customerLast" placeholder="Last name" autocomplete="family-name"></div>
       <div class="field field-full"><label for="customerAddress">Street Address *</label><input type="text" id="customerAddress" placeholder="123 Main St" autocomplete="street-address"></div>
@@ -3435,7 +3434,7 @@ Checkout →
       <div class="field"><label for="customerEmail">Email Address *</label><input type="email" id="customerEmail" placeholder="you@example.com" autocomplete="email"></div>
       <div class="field"><label for="customerPhone">Phone Number</label><input type="tel" id="customerPhone" placeholder="(555) 555-5555" autocomplete="tel"></div>
      
-<div class="field field-full"><label for="customerPayment/customercard">credit/debitcard *</label><input type="text" id="customerPayment" placeholder="Cardnumber/expdate/cvv"></div>
+
 
       
     </div>
